@@ -1,0 +1,10 @@
+# Simple grade checker program
+
+grade = int(input("Enter your grade: "))
+
+if grade >= 70:
+    print("Congrats! You passed!")
+elif grade >= 60:
+    print("You didn't pass, but you're close.")
+else:
+    print("You failed. Keep working—you can improve!")
